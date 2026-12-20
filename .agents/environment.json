@@ -1,0 +1,12 @@
+{
+  "baseImage": "python:3.12-slim",
+  "setupCommands": [
+    "uv sync --frozen"
+  ],
+  "envAllowlist": [],
+  "networkAllowlist": [
+    "pypi.org",
+    "files.pythonhosted.org"
+  ],
+  "timeoutSeconds": 900
+}
