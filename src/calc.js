@@ -3,7 +3,9 @@ export function add(a, b) {
 }
 
 export function divide(a, b) {
-  // Intentional edge case for RepoHive bot testing: no zero-division guard
+  if (b === 0) {
+    throw new Error('Cannot divide by zero');
+  }
   return a / b;
 }
 
