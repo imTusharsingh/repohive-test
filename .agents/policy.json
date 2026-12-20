@@ -1,10 +1,9 @@
 {
   "version": 1,
   "verify": {
-    "setup": "uv sync --frozen",
+    "setup": "",
     "commands": [
-      "uv run ruff check .",
-      "uv run pytest -q"
+      "npm test"
     ],
     "timeoutSec": 900
   },
